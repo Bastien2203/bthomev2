@@ -100,7 +100,7 @@ const (
 	Ampere                  Unit = "A"
 	CelsiusDegree           Unit = "°C"
 	Degree                  Unit = "°"
-	Milimeter               Unit = "mm"
+	Millimeter              Unit = "mm"
 	Meter                   Unit = "m"
 	Second                  Unit = "s"
 	KilowattHours           Unit = "kWh"
@@ -116,7 +116,7 @@ const (
 	MetersPerSecond         Unit = "m/s"
 	Volt                    Unit = "V"
 	Liter                   Unit = "L"
-	Mililiter               Unit = "mL"
+	Milliliter              Unit = "mL"
 	CubicMetersPerHour      Unit = "m³/hr"
 	Boolean                 Unit = "boolean"
 )
