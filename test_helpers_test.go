@@ -49,6 +49,13 @@ func AssertFloat(t *testing.T, got float64, want float64) {
 	}
 }
 
+func AssertEvent(t *testing.T, got Event, want Event) {
+	t.Helper()
+	if got != want {
+		t.Fatalf("expected '%s', got '%s'", want, got)
+	}
+}
+
 func AssertInt(t *testing.T, got, want int) {
 	t.Helper()
 	if got != want {

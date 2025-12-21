@@ -39,6 +39,12 @@ type BinaryValue struct {
 
 func (BinaryValue) IsMeasurementValue() {}
 
+type EventValue struct {
+	Event Event
+}
+
+func (EventValue) IsMeasurementValue() {}
+
 func (m Measurement) Float64() (float64, bool) {
 	if v, ok := m.Value.(NumberValue); ok {
 		return v.Number, true
@@ -65,4 +71,11 @@ func (m Measurement) Bytes() ([]byte, bool) {
 		return v.Raw, true
 	}
 	return nil, false
+}
+
+func (m Measurement) Event() (Event, bool) {
+	if v, ok := m.Value.(EventValue); ok {
+		return v.Event, true
+	}
+	return "", false
 }

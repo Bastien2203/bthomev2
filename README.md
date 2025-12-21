@@ -179,10 +179,24 @@ The service data payload consists of one or more measurements:
 | 0x00 | 1      | UINT8 | PacketID |
 
 
+### Object Events 
+
+| Object Id   | Device Type | EventId  | EventType        |
+|-------------|-------------|----------|------------------|
+| 0x3A        | Button      | 0x00     | None             |
+|             |             | 0x01     | press            |
+|             |             | 0x02     | double_press     |
+|             |             | 0x03     | triple_press     |
+|             |             | 0x04     | long_press       |
+|             |             | 0x05     | long_double_press|
+|             |             | 0x06     | long_triple_press|
+|             |             | 0x80     | hold_press         |
+
+
 
 ## Not supported (for now)
 
-- Events
+- Dimmer Events
 - Device (https://bthome.io/format/#device-information)
 - Encryption (https://bthome.io/format/#encryption)
 

@@ -90,4 +90,8 @@ var sensorRegistry = map[byte]Sensor{
 	0x2B: NewBinarySensor(SensorTamper),
 	0x2C: NewBinarySensor(SensorVibration),
 	0x2D: NewBinarySensor(SensorWindow),
+
+	// Object Events
+	0x3A: NewButtonEventSensor(),
+	// 0x3C: NewObjectEventSensor(),
 }
