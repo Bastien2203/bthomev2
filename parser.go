@@ -2,9 +2,11 @@ package bthomev2
 
 import (
 	"fmt"
+
+	"github.com/Bastien2203/bthomev2/types"
 )
 
-func ParseServiceData(payload []byte) (map[Property]Measurement, error) {
+func ParseServiceData(payload []byte) (map[types.Property]types.Measurement, error) {
 	if len(payload) < 1 {
 		return nil, fmt.Errorf("empty payload")
 	}
@@ -21,7 +23,7 @@ func ParseServiceData(payload []byte) (map[Property]Measurement, error) {
 		return nil, fmt.Errorf("only support bthome v2")
 	}
 
-	var results = map[Property]Measurement{}
+	var results = map[types.Property]types.Measurement{}
 	points := payload[1:]
 
 	for len(points) > 0 {

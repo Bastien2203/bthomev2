@@ -4,6 +4,8 @@ import (
 	"encoding/hex"
 	"fmt"
 	"testing"
+
+	"github.com/Bastien2203/bthomev2/types"
 )
 
 func HexString(s string) []byte {
@@ -14,7 +16,7 @@ func HexString(s string) []byte {
 	return b
 }
 
-func ParseSingle(t *testing.T, payload string, property Property) Measurement {
+func ParseSingle(t *testing.T, payload string, property types.Property) types.Measurement {
 	t.Helper()
 
 	b := HexString(payload)
@@ -49,7 +51,7 @@ func AssertFloat(t *testing.T, got float64, want float64) {
 	}
 }
 
-func AssertEvent(t *testing.T, got Event, want Event) {
+func AssertEvent(t *testing.T, got types.Event, want types.Event) {
 	t.Helper()
 	if got != want {
 		t.Fatalf("expected '%s', got '%s'", want, got)

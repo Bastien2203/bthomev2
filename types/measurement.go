@@ -1,4 +1,4 @@
-package bthomev2
+package types
 
 import "time"
 

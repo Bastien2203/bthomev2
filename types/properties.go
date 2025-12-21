@@ -1,21 +1,4 @@
-package bthomev2
-
-var ServiceDataUUID = 0xFCD2
-
-type DataType string
-
-const (
-	UINT8  DataType = "uint8"
-	UINT16 DataType = "uint16"
-	UINT32 DataType = "uint32"
-	SINT8  DataType = "sint8"
-	SINT16 DataType = "sint16"
-	SINT32 DataType = "sint32"
-	UINT24 DataType = "uint24"
-	RAW    DataType = "raw"
-	TEXT   DataType = "text"
-	EVENT  DataType = "event"
-)
+package types
 
 type Property string
 
@@ -93,51 +76,4 @@ const (
 	// Event objects
 	SensorButtonEvent Property = "button_event"
 	SensorDimmerEvent Property = "dimmer_event"
-)
-
-type Unit string
-
-const (
-	MetersPerSecondSquared  Unit = "m/s²"
-	Percentage              Unit = "%"
-	PartsPerMillion         Unit = "ppm"
-	Microsiemens            Unit = "µS/cm"
-	Ampere                  Unit = "A"
-	CelsiusDegree           Unit = "°C"
-	Degree                  Unit = "°"
-	Millimeter              Unit = "mm"
-	Meter                   Unit = "m"
-	Second                  Unit = "s"
-	KilowattHours           Unit = "kWh"
-	CubicMeter              Unit = "m³"
-	DegreesPerSecond        Unit = "°/s"
-	Lux                     Unit = "lux"
-	Kilogram                Unit = "kg"
-	Pound                   Unit = "lb"
-	MicrogramsPerCubicMeter Unit = "ug/m³"
-	Watt                    Unit = "W"
-	Hectopascal             Unit = "hPa"
-	RevolutionsPerMinute    Unit = "rpm"
-	MetersPerSecond         Unit = "m/s"
-	Volt                    Unit = "V"
-	Liter                   Unit = "L"
-	Milliliter              Unit = "mL"
-	CubicMetersPerHour      Unit = "m³/hr"
-	Boolean                 Unit = "boolean"
-)
-
-type Event string
-
-const (
-	EventButtonNone            Event = "none"
-	EventButtonPress           Event = "press"
-	EventButtonDoublePress     Event = "double_press"
-	EventButtonTriplePress     Event = "triple_press"
-	EventButtonLongPress       Event = "long_press"
-	EventButtonLongDoublePress Event = "long_double_press"
-	EventButtonLongTriplePress Event = "long_triple_press"
-	EventButtonHoldPress       Event = "hold_press"
-	EventDimmerNone            Event = "none"
-	EventDimmerRotateLeft      Event = "rotate_left"
-	EventDimmerRotateRight     Event = "rotate_right"
 )
